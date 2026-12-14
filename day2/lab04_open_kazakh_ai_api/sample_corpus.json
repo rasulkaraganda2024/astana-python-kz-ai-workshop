@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc-1",
+    "lang": "kk",
+    "title": "Python тілінде деректер талдау",
+    "body": "Python және SQLite FTS5 арқылы қазақша мәтіндерді жылдам іздеуге болады."
+  },
+  {
+    "id": "doc-2",
+    "lang": "kk",
+    "title": "Ашық қазақша ЖИ құралдары",
+    "body": "Астанадағы шеберханада сөзді тану және мәтін өңдеу модульдері MIT лицензиясымен жарияланады."
+  },
+  {
+    "id": "doc-3",
+    "lang": "ru",
+    "title": "Автоматизация тестирования на pytest",
+    "body": "Модульные тесты проверяют нормализацию казахских букв и корректность API ответов."
+  },
+  {
+    "id": "doc-4",
+    "lang": "en",
+    "title": "Open Source Community Study Group",
+    "body": "Astana Python developers collaborate on bilingual datasets and reproducible tooling."
+  }
+]

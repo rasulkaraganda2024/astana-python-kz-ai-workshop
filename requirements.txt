@@ -1,0 +1,6 @@
+# Core testing framework (standard library unittest also works out of the box)
+pytest>=8.0.0
+
+# Optional for Lab 04 HTTP API server mode
+fastapi>=0.115.0
+uvicorn>=0.30.0

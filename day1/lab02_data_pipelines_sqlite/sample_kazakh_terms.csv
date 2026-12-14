@@ -1,0 +1,17 @@
+term_en,term_kk,term_ru,category
+virtual environment,виртуалды орта,виртуальное окружение,tooling
+unit test,модульдік тест,модульный тест,testing
+data pipeline,деректер құбыры,конвейер данных,data
+open source,ашық бастапқы код,открытый исходный код,community
+artificial intelligence,жасанды интеллект,искусственный интеллект,ai
+speech recognition,сөзді тану,распознавание речи,ai
+speech synthesis,сөзді синтездеу,синтез речи,ai
+database index,дерекқор индексі,индекс базы данных,data
+command line interface,командалық жол интерфейсі,интерфейс командной строки,tooling
+type annotation,типтік аннотация,аннотация типов,python
+list comprehension,тізімдік өрнек,генератор списка,python
+dictionary,сөздік,словарь,python
+exception handling,ерекшеліктерді өңдеу,обработка исключений,python
+microservices,микросервистер,микросервисы,architecture
+dataset,деректер жиынтығы,набор данных,data
+tokenization,токендеу,токенизация,nlp
